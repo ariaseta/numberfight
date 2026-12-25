@@ -2,7 +2,7 @@
  --disp:"Avenir Next Condensed","Bahnschrift","Roboto Condensed","Arial Narrow",Impact,sans-serif;--text:"Avenir Next","Segoe UI",Roboto,system-ui,sans-serif}
 *{box-sizing:border-box;margin:0}
 [hidden]{display:none!important}
-html,body{height:100%;overflow:hidden;background:var(--ink);color:var(--bone);font-family:var(--text);user-select:none;-webkit-user-select:none;touch-action:manipulation}
+html,body{height:100%;height:100dvh;overflow:hidden;background:var(--ink);color:var(--bone);font-family:var(--text);user-select:none;-webkit-user-select:none;touch-action:manipulation}
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 #gl,#fx,#hud{position:fixed;inset:0;width:100%;height:100%}
@@ -97,5 +97,25 @@ h2{font:700 15px var(--text);color:#d5c7ae;margin:20px 0 8px}
  .note{width:160px}.note b{font-size:25px}.note.bad b{font-size:20px}#judge{font-size:46px;height:46px}
  #menu .panel{justify-content:flex-end;padding:24px 20px;background:linear-gradient(0deg,#17110ff5 66%,#17110f00)}h1{font-size:52px;margin-bottom:12px}h1 br{display:none}h2{margin-top:12px}
 }
-@media (max-height:680px) and (min-width:721px){#menu .panel{padding-block:16px}h1{font-size:58px}h1 br{display:none}h2{margin-top:10px}.go{margin-top:14px;padding-block:12px}}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important}.num{animation:rise .8s forwards!important}}
+
+/* Layar pendek: semua isi harus muat tanpa scroll */
+@media (max-height:860px){
+ #menu .panel{padding-block:14px}h1{font-size:min(56px,13vw);line-height:.9;margin-bottom:10px;white-space:nowrap}h1 br{display:none}
+ .lead{font-size:16px;line-height:1.4;max-width:46ch}h2{margin:12px 0 6px}.opts button{padding-block:8px}.go{margin-top:16px;padding-block:13px}
+}
+@media (max-height:640px){
+ #menu .panel{padding-block:10px}h1{font-size:min(42px,12vw);margin-bottom:6px}.lead{font-size:14px;line-height:1.35}
+ h2{font-size:13px;margin:7px 0 4px}#charInfo{font-size:13px;margin-top:5px}.opts button{padding-block:5px;font-size:18px;border-bottom-width:3px}.opts button small{font-size:12px;margin-top:1px}
+ .go{font-size:22px;margin-top:10px;padding-block:10px}
+ .bottom{gap:5px;bottom:8px}#lane{height:84px}.note{top:4px;height:64px;border-top-width:20px}.note b{font-size:28px}.note small{top:-20px}#lane>i{font-size:12px;padding-block:2px}
+ #pad button{height:46px;font-size:28px}#judge{font-size:38px;height:38px}#meter{font-size:17px}#pips i{height:12px}
+ #combo{font-size:46px;top:76px}.tools{top:70px}.center .panel{padding:18px 26px}.center h3{font-size:38px}.stats{gap:4px 20px;margin:10px 0 0;font-size:15px}.stats b{font-size:18px}.row .alt{margin-top:10px}
+}
+@media (max-height:480px){
+ #menu .lead,#charInfo,.opts button small{display:none}h1{font-size:min(34px,11vw)}h2{margin:5px 0 3px}
+ .top{padding-top:8px}.bar{height:18px}.meta{font-size:15px}#clock{font-size:32px}#combo{font-size:32px;top:58px}.tools{top:54px;flex-direction:row}
+ #lane{height:66px}.note{height:56px}.note b{font-size:24px}#lane>i{display:none}#pad button{height:40px;font-size:24px}#judge{font-size:30px;height:30px}
+ .center h3{font-size:28px}.center .lead{display:none}.stats{font-size:13px;gap:2px 20px}.stats b{font-size:15px}
+}
+@media (max-width:720px){.opts{flex-wrap:nowrap}.opts button{min-width:0;padding-inline:8px}.opts button small{white-space:normal}}
