@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jurus Hitung</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="fx"></div>
+
+<div id="hud" hidden>
+  <div class="top">
+    <div class="side p1"><div class="bar"><i class="lag"></i><i class="hp"></i></div><div class="meta"><b class="nm"></b><span class="wins"></span></div></div>
+    <div id="clock">99</div>
+    <div class="side p2"><div class="bar"><i class="lag"></i><i class="hp"></i></div><div class="meta"><b class="nm"></b><span class="wins"></span></div></div>
+  </div>
+  <div id="combo"><b></b><span>benar beruntun</span></div>
+  <div class="bottom">
+    <div id="judge" aria-live="polite"></div>
+    <div id="meter"><span>Super</span><div id="pips"></div></div>
+    <div id="lane"><i>Cool</i><i>Great</i><i>Perfect</i></div>
+    <div id="pad"></div>
+  </div>
+  <div class="tools"><button id="btnPause">Jeda</button><button id="btnMute">Suara: nyala</button></div>
+</div>
+<div id="banner"><small></small><b></b></div>
+
+<div id="menu" class="screen">
+  <div class="panel">
+    <h1>Jurus <br>Hitung</h1>
+    <p class="lead">Soal datang satu per satu. Pilih angka jawabannya sebelum lewat garis. Kalau telat, pukulanmu gagal. Lima benar beruntun membuka jurus super.</p>
+    <h2>Petarung</h2><div class="opts chars" id="optChar"></div>
+    <p id="charInfo"></p>
+    <h2>Soal</h2><div class="opts" id="optLevel"></div>
+    <h2>Musuh</h2><div class="opts" id="optSpeed"></div>
+    <button class="go" id="btnStart">Mulai bertarung</button>
+  </div>
+</div>
+
+<div id="modal" class="screen center" hidden><div class="panel" id="modalBox"></div></div>
+
+<script src="js/soal.js?v=4"></script>
+<script src="js/audio.js?v=4"></script>
+<script src="js/render.js?v=4"></script>
+<script src="js/fighter.js?v=4"></script>
+<script src="js/game.js?v=4"></script>
+</body>
+</html>
